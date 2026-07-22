@@ -1,0 +1,13 @@
+{
+  "zookeep-project-guid": "a3178f26-e21a-45d7-b868-ca8fbcff154a",
+  "name": "intraflow",
+  "repo-type": "python-2026-03",
+  "license": "CC0-1.0",
+  "repository": {
+    "name": "intraflow",
+    "visibility": "public"
+  },
+  "python-package": {
+    "name": "intraflow"
+  }
+}
